@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "manD 1.0 (Dargahi Nobari et al., 2023)",
+  "description": "A derivative BIDS EEG dataset of 9-channel scalp EEG recorded at 256 Hz from 50 participants during simulated manual and automated driving. The recordings include non-driving secondary tasks and emotion-induction and familiarization drives. The upstream EDF files had already been band-pass filtered and cleaned of bad channels and frozen segments, and they were standardized to BIDS with an automated quality-control report.",
+  "methods_description": "EEG was recorded with a BIOPAC B-ALERT X10 system (Poz, Fz, Cz, C3, C4, F3, F4, P3, P4, referenced to two mastoids). The upstream authors preprocessed the data in AcqKnowledge 4 with a 0.1-67 Hz band-pass filter, interpolation or removal of bad channels and frozen segments, and removal of the initial ~24 s. They then exported 256 Hz EDF files.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Khazar Dargahi Nobari": {
       "orcid": "0000-0002-6966-0467",
@@ -19,6 +24,23 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "driving simulator"
+    },
+    {
+      "term": "driver monitoring"
+    },
+    {
+      "term": "automated driving"
+    },
+    {
+      "term": "emotion induction"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/SG9TMD",
@@ -41,14 +63,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "manD 1.0 (Dargahi Nobari et al., 2023)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "602 MB (281 files)"
   ],
@@ -59,29 +78,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "A BIDS-formatted EEG subset of the manD 1.0 multimodal driver monitoring dataset. It contains 9-channel scalp EEG recorded at 256 Hz from 50 participants during simulated manual and automated driving, with non-driving secondary tasks and emotion-induction drives. In total there are 279 recordings (about 37 hours) across 10 sessions, intended for driver state modeling in assisted driving automation.",
-  "methods_description": "EEG was recorded with a BIOPAC B-ALERT X10 system at 256 Hz from nine scalp channels (Poz, Fz, Cz, C3, C4, F3, F4, P3, P4), referenced to two mastoids. Participants completed simulated manual and automated driving sessions that included familiarization drives and emotion-induction drives (anger, fear, sadness, surprise, no emotion).",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "driving simulation"
-    },
-    {
-      "term": "driver monitoring"
-    },
-    {
-      "term": "automated driving"
-    },
-    {
-      "term": "emotion induction"
-    },
-    {
-      "term": "Automobile Driving",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001334"
-    }
-  ],
-  "source_hash": "0d260932a41e09d8475e40cc169694c88660350d13b30efc21609ca08854063f"
+  "source_hash": "8d679e0afe1a3e37b96de23533fcc3cdecd03db2d9db1b52318c954502fb9951"
 }
