@@ -1,0 +1,87 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Khazar Dargahi Nobari": {
+      "orcid": "0000-0002-6966-0467",
+      "affiliations": [
+        {
+          "name": "TU Dortmund University"
+        }
+      ]
+    },
+    "Torsten Bertram": {
+      "orcid": "0000-0002-6096-8190",
+      "affiliations": [
+        {
+          "name": "TU Dortmund University"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/SG9TMD",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-024-03137-y",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001216",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001216",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "manD 1.0 (Dargahi Nobari et al., 2023)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "602 MB (281 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "A BIDS-formatted EEG subset of the manD 1.0 multimodal driver monitoring dataset. It contains 9-channel scalp EEG recorded at 256 Hz from 50 participants during simulated manual and automated driving, with non-driving secondary tasks and emotion-induction drives. In total there are 279 recordings (about 37 hours) across 10 sessions, intended for driver state modeling in assisted driving automation.",
+  "methods_description": "EEG was recorded with a BIOPAC B-ALERT X10 system at 256 Hz from nine scalp channels (Poz, Fz, Cz, C3, C4, F3, F4, P3, P4), referenced to two mastoids. Participants completed simulated manual and automated driving sessions that included familiarization drives and emotion-induction drives (anger, fear, sadness, surprise, no emotion).",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "driving simulation"
+    },
+    {
+      "term": "driver monitoring"
+    },
+    {
+      "term": "automated driving"
+    },
+    {
+      "term": "emotion induction"
+    },
+    {
+      "term": "Automobile Driving",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001334"
+    }
+  ],
+  "source_hash": "0d260932a41e09d8475e40cc169694c88660350d13b30efc21609ca08854063f"
+}
