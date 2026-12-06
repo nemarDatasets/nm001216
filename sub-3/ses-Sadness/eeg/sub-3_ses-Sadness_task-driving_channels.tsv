@@ -1,0 +1,10 @@
+name	type	units
+Poz	EEG	uV
+Fz	EEG	uV
+Cz	EEG	uV
+C3	EEG	uV
+C4	EEG	uV
+F3	EEG	uV
+F4	EEG	uV
+P3	EEG	uV
+P4	EEG	uV

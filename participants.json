@@ -1,0 +1,64 @@
+{
+  "sex": {
+    "Description": "Physiological gender",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "handedness": {
+    "Description": "Handedness of the participant",
+    "Levels": {
+      "l": "left",
+      "r": "right"
+    }
+  },
+  "age": {
+    "Description": "Age of the participant",
+    "Units": "years"
+  },
+  "DE (year)": {
+    "Description": "Since when do you have driver's license?"
+  },
+  "DE (distance)": {
+    "Description": "How many kilometers have you driven per month in the last year?",
+    "Levels": {
+      "0": "I never drive a car myself.",
+      "1": "Less than 50 km per month.",
+      "2": "Between 50 km and 500 km per month.",
+      "3": "More than 500 km per month."
+    },
+    "Units": "km"
+  },
+  "Height": {
+    "Description": "Height of participant",
+    "Units": "m"
+  },
+  "BMI": {
+    "Description": "Body mass index - weight/height^2",
+    "Units": "kg/m^2"
+  },
+  "No MS": {
+    "Description": "Driving without motion sickness symptoms.",
+    "Levels": {
+      "0": "with motion sickness",
+      "1": "without motion sickness"
+    }
+  },
+  "Glasses": {
+    "Description": "Driving with or without glasses",
+    "Levels": {
+      "0": "without glasses",
+      "1": "with glasses"
+    }
+  },
+  "AD experience": {
+    "Description": "Have you ever experienced AS or AD?",
+    "Levels": {
+      "0": "Never before",
+      "1": "Assistance systems such as tempomat",
+      "2": "Automated driving in simulator or virtual reality",
+      "3": "Automated driving in vehicle"
+    }
+  }
+}
