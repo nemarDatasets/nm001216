@@ -1,3 +1,9 @@
+1.0.1 2026-12-06
+  - Declared DatasetType "derivative" with GeneratedBy documenting upstream AcqKnowledge 4 preprocessing (0.1-67 Hz band-pass, bad-channel/frozen-segment interpolation, initial ~24 s discarded) and EEG-BIDS.py export.
+  - Renamed SoftwareFilters key in *_eeg.json from "Anti-aliasing filter" to "AcqKnowledge band-pass (upstream)".
+  - Stripped "doi:" prefix from SourceDatasets[0].DOI.
+  - Clarified upstream preprocessing, EDF header export-date replacement, and derivatives/neuralreport/ in README.md.
+
 1.0.0 2026-12-06
   - Repackaged EEG-BIDS from Dataverse doi:10.7910/DVN/SG9TMD (V2.0, CC-BY-4.0) with task-driving entity, scrubbed EDF dates, and verbatim TU Dortmund ethics approval.
 

@@ -8,7 +8,7 @@
   "EEGReference": "two mastoids",
   "PowerLineFrequency": 50,
   "SoftwareFilters": {
-    "Anti-aliasing filter": {
+    "AcqKnowledge band-pass (upstream)": {
       "low_cutoff (Hz)": 0.1,
       "high_cutoff (Hz)": 67
     }

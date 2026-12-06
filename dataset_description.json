@@ -1,8 +1,8 @@
 {
   "Name": "manD 1.0 (Dargahi Nobari et al., 2023)",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Khazar Dargahi Nobari",
@@ -16,9 +16,20 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.7910/DVN/SG9TMD",
+      "DOI": "10.7910/DVN/SG9TMD",
       "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/SG9TMD&version=2.0"
     }
   ],
-  "HowToAcknowledge": "Please cite Dargahi Nobari & Bertram (2024), Scientific Data (doi:10.1038/s41597-024-03137-y), and the Harvard Dataverse deposit doi:10.7910/DVN/SG9TMD (V2.0)."
+  "HowToAcknowledge": "Please cite Dargahi Nobari & Bertram (2024), Scientific Data (doi:10.1038/s41597-024-03137-y), and the Harvard Dataverse deposit doi:10.7910/DVN/SG9TMD (V2.0).",
+  "GeneratedBy": [
+    {
+      "Name": "BIOPAC AcqKnowledge 4 and EEG-BIDS.py (upstream)",
+      "Description": "Upstream authors preprocessed the recordings in AcqKnowledge 4 (0.1-67 Hz band-pass filter, bad-channel and frozen-segment interpolation or removal, initial 6000 samples / ~24 s discarded) and exported 256 Hz EDFs via code/EEG-BIDS.py.",
+      "CodeURL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/SG9TMD&version=2.0"
+    },
+    {
+      "Name": "nemar-digestion-framework (build_sg9tmd.py)",
+      "Description": "Standardized BIDS filenames with task-driving entity, replaced EDF header export dates with 01.01.85, omitted flatline sub-29/ses-Surprise, and generated sanitized NeuralReport QC."
+    }
+  ]
 }
