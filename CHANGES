@@ -1,3 +1,8 @@
+1.0.2 2026-12-11
+  - Metadata-only revision answering NEMAR review UID 222529: updated Name, README.md heading, .nemar/metadata.json title, and NeuralReport title to "manD 1.0 (EEG-only subset)", while citing the upstream Harvard Dataverse multimodal dataset title "manD 1.0" (DOI 10.7910/DVN/SG9TMD, Version 2.0) separately.
+  - Recorded Version "2.0" explicitly in SourceDatasets alongside DOI 10.7910/DVN/SG9TMD, and preserved all conversion and excluded-recording (sub-29_ses-Surprise) notes in README.md.
+  - Added .gitattributes so HTML, JSON, TSV, VHDR, VMRK, and Markdown/text metadata files stay in regular Git. No recordings changed.
+
 1.0.1 2026-12-06
   - Declared DatasetType "derivative" with GeneratedBy documenting upstream AcqKnowledge 4 preprocessing (0.1-67 Hz band-pass, bad-channel/frozen-segment interpolation, initial ~24 s discarded) and EEG-BIDS.py export.
   - Renamed SoftwareFilters key in *_eeg.json from "Anti-aliasing filter" to "AcqKnowledge band-pass (upstream)".

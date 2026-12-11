@@ -1,6 +1,6 @@
 {
-  "Name": "manD 1.0 (Dargahi Nobari et al., 2023)",
-  "Version": "1.0.1",
+  "Name": "manD 1.0 (EEG-only subset)",
+  "Version": "1.0.2",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -12,15 +12,17 @@
     "The study is first approved by the ethics commission of TU Dortmund University."
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.1038/s41597-024-03137-y"
+    "https://doi.org/10.1038/s41597-024-03137-y",
+    "https://doi.org/10.7910/DVN/SG9TMD"
   ],
   "SourceDatasets": [
     {
       "DOI": "10.7910/DVN/SG9TMD",
-      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/SG9TMD&version=2.0"
+      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/SG9TMD&version=2.0",
+      "Version": "2.0"
     }
   ],
-  "HowToAcknowledge": "Please cite Dargahi Nobari & Bertram (2024), Scientific Data (doi:10.1038/s41597-024-03137-y), and the Harvard Dataverse deposit doi:10.7910/DVN/SG9TMD (V2.0).",
+  "HowToAcknowledge": "Please cite Dargahi Nobari & Bertram (2024), Scientific Data (https://doi.org/10.1038/s41597-024-03137-y), and the Harvard Dataverse release: Dargahi Nobari, K. & Bertram, T. (2024). \"manD 1.0\", Version 2.0, Harvard Dataverse, https://doi.org/10.7910/DVN/SG9TMD.",
   "GeneratedBy": [
     {
       "Name": "BIOPAC AcqKnowledge 4 and EEG-BIDS.py (upstream)",

@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-06T06:10:10+00:00",
   "dataset_id": "bids",
-  "dataset_title": "manD 1.0 (Dargahi Nobari et al., 2023)",
+  "dataset_title": "manD 1.0 (EEG-only subset)",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",

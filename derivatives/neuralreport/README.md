@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `manD 1.0 (Dargahi Nobari et al., 2023)`.
+Automated signal quality and feasibility summary for `manD 1.0 (EEG-only subset)`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

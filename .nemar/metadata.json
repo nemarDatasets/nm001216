@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "manD 1.0 (Dargahi Nobari et al., 2023)",
+  "title": "manD 1.0 (EEG-only subset)",
   "description": "A derivative BIDS EEG dataset of 9-channel scalp EEG recorded at 256 Hz from 50 participants during simulated manual and automated driving. The recordings include non-driving secondary tasks and emotion-induction and familiarization drives. The upstream EDF files had already been band-pass filtered and cleaned of bad channels and frozen segments, and they were standardized to BIDS with an automated quality-control report.",
   "methods_description": "EEG was recorded with a BIOPAC B-ALERT X10 system (Poz, Fz, Cz, C3, C4, F3, F4, P3, P4, referenced to two mastoids). The upstream authors preprocessed the data in AcqKnowledge 4 with a 0.1-67 Hz band-pass filter, interpolation or removal of bad channels and frozen segments, and removal of the initial ~24 s. They then exported 256 Hz EDF files.",
   "license": "CC-BY-4.0",
