@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simulated Manual and Automated Driving Scalp EEG Recordings in 50 Adults (manD 1.0 EEG Subset)",
-  "description": "A derivative BIDS EEG subset of the manD 1.0 multimodal driver-monitoring dataset, containing 256 Hz 9-channel scalp EEG recorded with a BIOPAC B-ALERT X10 from 50 participants during simulated manual and automated driving. Recordings (279 EDF files, about 37 hours) cover emotion-induction and familiarization drives with non-driving secondary tasks. The upstream authors had already preprocessed the data, and an automated quality-control report is included.",
-  "methods_description": "9-channel scalp EEG (Poz, Fz, Cz, C3, C4, F3, F4, P3, P4; mastoid reference) was recorded with a BIOPAC B-ALERT X10 during simulated driving. Upstream preprocessing in AcqKnowledge 4 included 0.1-67 Hz band-pass filtering, interpolation or removal of bad channels and frozen segments, and discarding the first ~24 s. The data were exported to 256 Hz EDF and standardized to BIDS.",
+  "description": "Scalp EEG recordings from 50 adults during simulated manual and automated driving, including non-driving secondary tasks and emotion-induction and familiarization drives. The dataset is the EEG subset of the multimodal manD 1.0 driver-monitoring benchmark. It provides 279 EDF recordings (about 37 hours) at 256 Hz from 9 channels, converted to BIDS with quality-control derivatives.",
+  "methods_description": "Nine-channel scalp EEG (Poz, Fz, Cz, C3, C4, F3, F4, P3, P4, referenced to two mastoids) was recorded with a BIOPAC B-ALERT X10 during simulated driving. Upstream authors preprocessed the data in AcqKnowledge 4 with a 0.1-67 Hz band-pass filter, interpolation or removal of bad channels and frozen segments, and discarding of the first ~24 s. The data were exported as 256 Hz EDF files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -84,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d54923983f7696c798f18132c60a2fd6a159fcd668bddc3e25fe370a5a07ddf5"
+  "source_hash": "c04d991f91cff65c3ac2204f2e0f4cc765448b1a49c3eaec28d1747bc62da073"
 }
