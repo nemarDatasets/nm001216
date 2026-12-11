@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "manD 1.0 (EEG-only subset)",
+  "title": "Simulated Manual and Automated Driving Scalp EEG Recordings in 50 Adults (manD 1.0 EEG Subset)",
   "description": "A derivative BIDS EEG subset of the manD 1.0 multimodal driver-monitoring dataset, containing 256 Hz 9-channel scalp EEG recorded with a BIOPAC B-ALERT X10 from 50 participants during simulated manual and automated driving. Recordings (279 EDF files, about 37 hours) cover emotion-induction and familiarization drives with non-driving secondary tasks. The upstream authors had already preprocessed the data, and an automated quality-control report is included.",
   "methods_description": "9-channel scalp EEG (Poz, Fz, Cz, C3, C4, F3, F4, P3, P4; mastoid reference) was recorded with a BIOPAC B-ALERT X10 during simulated driving. Upstream preprocessing in AcqKnowledge 4 included 0.1-67 Hz band-pass filtering, interpolation or removal of bad channels and frozen segments, and discarding the first ~24 s. The data were exported to 256 Hz EDF and standardized to BIDS.",
   "license": "CC-BY-4.0",

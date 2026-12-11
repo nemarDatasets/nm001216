@@ -1,5 +1,6 @@
-# manD 1.0 (EEG-only subset)
+# Simulated Manual and Automated Driving Scalp EEG Recordings in 50 Adults (manD 1.0 EEG Subset)
 
+- **Upstream dataset title (Harvard Dataverse):** `"manD 1.0"` (expanded in BIDS `Name` to state task, modality, and population per UID 223699).
 Upstream source dataset: Dargahi Nobari, Khazar; Bertram, Torsten (2024), "manD 1.0", Version 2.0, Harvard Dataverse, https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/SG9TMD&version=2.0 (DOI: 10.7910/DVN/SG9TMD, Version 2.0). Licence: CC-BY-4.0.
 Associated publication: Dargahi Nobari & Bertram (2024), Scientific Data, DOI: 10.1038/s41597-024-03137-y (PMC10981655).
 

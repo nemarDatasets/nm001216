@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-06T06:10:10+00:00",
   "dataset_id": "bids",
-  "dataset_title": "manD 1.0 (EEG-only subset)",
+  "dataset_title": "Simulated Manual and Automated Driving Scalp EEG Recordings in 50 Adults (manD 1.0 EEG Subset)",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",

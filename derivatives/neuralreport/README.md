@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `manD 1.0 (EEG-only subset)`.
+Automated signal quality and feasibility summary for `Simulated Manual and Automated Driving Scalp EEG Recordings in 50 Adults (manD 1.0 EEG Subset)`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG
