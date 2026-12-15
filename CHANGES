@@ -1,4 +1,4 @@
-1.0.3 2026-12-11
+1.0.3	2026-12-15
   - Replaced compact title with descriptive Title stating task, modality, and population ("Simulated Manual and Automated Driving Scalp EEG Recordings in 50 Adults (manD 1.0 EEG Subset)") across dataset_description.json, README.md, .nemar/metadata.json, and derivatives/neuralreport/ per UID 223699, while citing the exact upstream Harvard Dataverse title "manD 1.0" (DOI 10.7910/DVN/SG9TMD, Version 2.0) separately in README.md and HowToAcknowledge.
   - Added .gitattributes to keep metadata, JSON, TSV, and HTML files in regular Git; no recordings changed.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
