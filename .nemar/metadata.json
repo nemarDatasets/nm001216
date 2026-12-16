@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simulated Manual and Automated Driving Scalp EEG Recordings in 50 Adults (manD 1.0 EEG Subset)",
-  "description": "This dataset provides scalp EEG recordings from 50 adults during simulated manual and automated driving, including non-driving secondary tasks and emotion-induction drives. It comprises 279 recordings (about 37 hours) acquired at 256 Hz with a 9-channel BIOPAC B-ALERT X10 system. It is the EEG subset of the multimodal manD 1.0 driver-monitoring dataset, restructured as a BIDS derivative with preprocessed EDF files.",
-  "methods_description": "EEG was recorded with a BIOPAC B-ALERT X10 9-channel system (Poz, Fz, Cz, C3, C4, F3, F4, P3, P4, referenced to two mastoids) during simulated manual and automated driving. The original authors preprocessed the data in AcqKnowledge 4 (0.1-67 Hz band-pass filter, bad-channel and frozen-segment interpolation or removal, first ~24 s discarded) and exported 256 Hz EDF files.",
+  "description": "This dataset provides 256 Hz scalp EEG recordings from 50 adults during simulated manual and automated driving with non-driving secondary tasks. It comprises 279 EDF recordings (about 37 hours) acquired with a 9-channel BIOPAC B-ALERT X10 system across emotion-induction and familiarization drives. It is the EEG subset of the multimodal manD 1.0 driver monitoring dataset, reformatted to BIDS.",
+  "methods_description": "Nine EEG channels (Poz, Fz, Cz, C3, C4, F3, F4, P3, P4) were recorded with a BIOPAC B-ALERT X10, referenced to two mastoids. Upstream authors preprocessed the data in AcqKnowledge 4 (0.1-67 Hz band-pass filter, interpolation or removal of bad channels and frozen segments, discarding the first ~24 s) and exported to 256 Hz EDF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -29,7 +29,7 @@
       "term": "EEG"
     },
     {
-      "term": "driving simulation"
+      "term": "driving simulator"
     },
     {
       "term": "automated driving"
@@ -84,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5aa2267796d01755f257467ab6c605e76f79f082031598cda7af7bcb5490e3a7"
+  "source_hash": "d0720bdd9ae28a3046ee9db87f1c87b74db604d9429373a4795c20976a79e6a0"
 }
