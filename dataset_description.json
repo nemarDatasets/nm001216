@@ -1,6 +1,6 @@
 {
   "Name": "Simulated Manual and Automated Driving Scalp EEG Recordings in 50 Adults (manD 1.0 EEG Subset)",
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
