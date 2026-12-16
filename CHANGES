@@ -1,3 +1,6 @@
+1.0.5 2026-12-16
+  - Added verbatim LICENSE matching dataset_description.json.
+
 1.0.4 2026-12-16
   - Clarified in README.md that upstream code/ scripts (including code/EEG-BIDS.py) are not bundled in this release.
   - Stored derivatives/neuralreport/report.html as a regular Git file per .gitattributes (replacing the 102-byte annex pointer).
