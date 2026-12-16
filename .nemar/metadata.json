@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simulated Manual and Automated Driving Scalp EEG Recordings in 50 Adults (manD 1.0 EEG Subset)",
-  "description": "This dataset provides 256 Hz scalp EEG recordings from 50 adults during simulated manual and automated driving with non-driving secondary tasks. It comprises 279 EDF recordings (about 37 hours) acquired with a 9-channel BIOPAC B-ALERT X10 system across emotion-induction and familiarization drives. It is the EEG subset of the multimodal manD 1.0 driver monitoring dataset, reformatted to BIDS.",
-  "methods_description": "Nine EEG channels (Poz, Fz, Cz, C3, C4, F3, F4, P3, P4) were recorded with a BIOPAC B-ALERT X10, referenced to two mastoids. Upstream authors preprocessed the data in AcqKnowledge 4 (0.1-67 Hz band-pass filter, interpolation or removal of bad channels and frozen segments, discarding the first ~24 s) and exported to 256 Hz EDF.",
+  "description": "A BIDS-formatted derivative EEG subset of the manD 1.0 multimodal driver-monitoring dataset. It contains 256 Hz, 9-channel scalp EEG recorded with a BIOPAC B-ALERT X10 from 50 adults during simulated manual and automated driving with non-driving secondary tasks. The data comprise 279 preprocessed EDF recordings (about 37 hours) across emotion-induction and familiarization sessions.",
+  "methods_description": "Scalp EEG was recorded with a BIOPAC B-ALERT X10 (Poz, Fz, Cz, C3, C4, F3, F4, P3, P4, referenced to both mastoids) during simulated driving. The upstream authors preprocessed the data in AcqKnowledge 4 with a 0.1-67 Hz band-pass filter, interpolation or removal of bad channels and frozen segments, and removal of the first ~24 s of each recording. The data were then exported as 256 Hz EDF files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,10 +26,13 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "driving simulator"
+      "term": "driving simulation"
     },
     {
       "term": "automated driving"
@@ -41,9 +44,9 @@
       "term": "emotion induction"
     },
     {
-      "term": "Electroencephalography",
+      "term": "Automobile Driving",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001334"
     }
   ],
   "related_identifiers": [
@@ -84,5 +87,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d0720bdd9ae28a3046ee9db87f1c87b74db604d9429373a4795c20976a79e6a0"
+  "source_hash": "fadb6414ba56b97d65d98ddb572581489e1ab85c8ede8348b8bb65aca2ead429"
 }
