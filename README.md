@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001216-blue)](https://doi.org/10.82901/nemar.nm001216)
+
 # Simulated Manual and Automated Driving Scalp EEG Recordings in 50 Adults (manD 1.0 EEG Subset)
 
 - **Upstream dataset title (Harvard Dataverse):** `"manD 1.0"` (expanded in BIDS `Name` to state task, modality, and population per UID 223699).
